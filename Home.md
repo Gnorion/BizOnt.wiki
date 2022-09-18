@@ -31,3 +31,5 @@ In practical terms, developing an ontology includes:
 * defining the properties of each class(attributes, slots) and describing allowed values for them,
 * assigning values for properties of instances of the classes.
 * defining the relationships between classes 
+
+[[Defining Data Models]]
