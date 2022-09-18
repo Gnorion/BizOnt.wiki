@@ -9,7 +9,25 @@ They are used for representing shareable and reusable knowledge across a domain.
 
 It is a way of organizing concepts, information, and ideas that is meant to be universal within a particular business domain, and allows for a common language to be spoken.
 
+Why would someone want to develop an ontology? Some of the reasons are:
+
+* To share common understanding of the structure of information among people or software agents
+* To enable reuse of domain knowledge
+* To make domain assumptions explicit
+* To separate domain knowledge from the operational knowledge
+* To analyze domain knowledge
+
+Definitions
 * entity: Represents an objects or thing, for example: person, man, woman.
 * relation: Represents relationships between things, for example, a parent-child relationship between two person entities. Can be 1..1, 1..n, n..n
 * role: Describes the participation of entities in a relation. For example, in a marriage relation, there are roles of husband and wife, respectively.
 * resource: Represents the properties associated with an entity or a relation, for example, a name or date. Resources consist of primitive types and values, such as strings or integers.
+
+
+In practical terms, developing an ontology includes:
+
+* defining classes in the ontology,
+* arranging the classes in a taxonomic (subclass–superclass) hierarchy,
+* defining the properties of each class(attributes, slots) and describing allowed values for them,
+* assigning values for properties of instances of the classes.
+* defining the relationships between classes 
