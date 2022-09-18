@@ -1,5 +1,5 @@
-# Welcome to the BizViz wiki!
+# Welcome to the BizOnt wiki!
 
-# BizViz
+# BizOntology
 
-Buisness Language visual programming environment
+Business Ontology Definition Environment
