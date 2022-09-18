@@ -1,6 +1,6 @@
 # Welcome to the BizOnt wiki!
 
-# BizOntology
+# What is an Ontology?
 
 Business Ontology Definition Environment
 
