@@ -1,4 +1,5 @@
 # Welcome to the BizOnt wiki!
+* [BizDev Home](https://github.com/AionNext/BizDev/wiki)
 
 # What is an Ontology?
 
