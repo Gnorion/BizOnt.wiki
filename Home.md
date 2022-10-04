@@ -39,4 +39,4 @@ More Detail
 * [[Facts]]
 
 Examples
-* [[Protege]]
+* [[Protege]] Model of the components of a BizVR Decision Model
