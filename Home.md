@@ -40,5 +40,5 @@ More Detail
 
 Examples
 * [[Protege]] Model of the components of a BizVR Decision Model
-* [[Protege]] Model of the components of a BizVR Decision Model
-* [[Protege]] Model of the components of a BizVR Decision Model
+* [[Protege Spotify Ontology]] Model of the Spotify music, artists, tracks and playlists
+* [[Protege Insurance Ontology ]] Model of Insurance (simple)
