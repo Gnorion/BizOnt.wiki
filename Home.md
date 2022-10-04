@@ -40,3 +40,5 @@ More Detail
 
 Examples
 * [[Protege]] Model of the components of a BizVR Decision Model
+* [[Protege]] Model of the components of a BizVR Decision Model
+* [[Protege]] Model of the components of a BizVR Decision Model
