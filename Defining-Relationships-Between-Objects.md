@@ -16,7 +16,7 @@ define model CLAIM                              // Define an object called CLAIM
 define model AUDITTRAIL                         // Define an objects called AUDITTRAIL
     ID, SUB_NO, CLAIM_NO, DETAILS, DATE         // The properties of an AuditTrail
 define association				// An association between Claim and AUDITTRAIL
-	source to target role audittrails    	// An audit trail has a parent claim				
+	source to target role audittrails    	// An audit trail has a parent claim
 	target to source role claim		// claims have a collection of audit trails
 	source 	 CLAIM				// parent class
 	target	 AUDITRAIL			// child class
