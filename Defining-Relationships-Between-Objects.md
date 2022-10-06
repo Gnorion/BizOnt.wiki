@@ -2,7 +2,11 @@
 ```js
 define model SUBSCRIBER
     SUB_NO
-    claims (CLAIM)*           // subscribers have claims (this is just a list/collection/set/array of claims)
+    claims (CLAIM)*           
+// subscribers have claims 
+// This is just a list/collection/set/array of claims
+// Either physically embedded as in a json structure
+// Or logically embedded by means of primary and foreign keys
 
 ```
 Its NOT an association. Associations are more rigorous relationships
@@ -11,14 +15,14 @@ define model CLAIM                              // Define an object called CLAIM
     ID, CLAIM_NO, AMOUNT, DATE                  // The properties of a Claim
 define model AUDITTRAIL                         // Define an objects called AUDITTRAIL
     ID, SUB_NO, CLAIM_NO, DETAILS, DATE         // The properties of an AuditTrail
-define association				// A defined association between Clain and AUDITTRAIL
+define association				// An association between Claim and AUDITTRAIL
 	source to target role audittrails    	// An audit trail has a parent claim				
 	target to source role claim		// claims have a collection of audit trails
 	source 	 CLAIM				// parent class
 	target	 AUDITRAIL			// child class
 	cardinality 1..N			// 1..N, N..1, N..N, N..1
 	navigability bidirectional		// source->target, target->source, bidirectional
-	join AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO // Only required if the associated collection is not embedded as in json
+	join AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO // Primary/foreign key
                                                 // It might be in a database for example
 ```
 	
