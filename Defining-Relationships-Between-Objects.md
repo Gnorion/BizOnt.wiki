@@ -1,5 +1,6 @@
 # Defining Relationships Between Objects. 
 ONTOLOGY IDEAS AND ALTERNATIVE NOTATIONS
+How would N..N be handled in json?
 ## The Problem
 Suppose you have two collections of objects CLAIMS and AUDITTRAILS.
 
