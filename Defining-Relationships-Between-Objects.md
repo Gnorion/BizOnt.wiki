@@ -1,4 +1,15 @@
-#Defining Relationships Between Objects. ONTOLOGY IDEAS
+# Defining Relationships Between Objects. 
+ONTOLOGY IDEAS AND ALTERNATIVE NOTATIONS
+## The Problem
+Suppose you have two collections of objects CLAIMS and AUDITTRAILS.
+
+Every claim will have one or more audit trail records (the first being created when the claim is initially submitted)
+
+As the claim is processed an audit trail records is added to show what has happened.
+
+How should we represent the relationships between claims and audittrails?
+## Some Examples
+
 ```js
 define model SUBSCRIBER
     SUB_NO
@@ -7,17 +18,17 @@ define model SUBSCRIBER
 // This is just a list/collection/set/array of claims
 // Either physically embedded as in a json structure
 // Or logically embedded by means of primary and foreign keys
-
 ```
-Its NOT an association. Associations are more rigorous relationships
+
+## Defining Associations (Relationships) More Formally
 ```js
 define model CLAIM                              // Define an object called CLAIM
     ID, CLAIM_NO, AMOUNT, DATE                  // The properties of a Claim
 define model AUDITTRAIL                         // Define an objects called AUDITTRAIL
     ID, SUB_NO, CLAIM_NO, DETAILS, DATE         // The properties of an AuditTrail
 define association				// An association between Claim and AUDITTRAIL
-	source to target role audittrails    	// An audit trail has a parent claim
-	target to source role claim		// claims have a collection of audit trails
+	source-to-target role audittrails    	// An audit trail has a parent claim
+	target-to-source role claim		// claims have a collection of audit trails
 	source 	 CLAIM				// parent class
 	target	 AUDITRAIL			// child class
 	cardinality 1..N			// 1..N, N..1, N..N, N..1
@@ -26,7 +37,7 @@ define association				// An association between Claim and AUDITTRAIL
                                                 // It might be in a database for example
 ```
 	
-We could do it in a single line						
+We could do it more concisely like this						
 ```js
 define association CLAIM (theclaim) <1..N> AUDITRAIL (thetrails) join "AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO"
 ```
@@ -36,9 +47,9 @@ theTrails is the role name that lets CLAIM navigate to its collection of AUDITRA
 define association CLAIM <1..N> AUDITRAIL (thetrails) join "AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO" // claim to auditrails only
 
 define association 
-	role SUBSCRIBER hasClaims CLAIM*				// a subscriber can have many claims (0..N)
-	role CLAIM isOwnedBy SUBSCRIBER					// a claim is owned by one subsciber
-	join CLAIM.SUB_NO = CLAIM.CLAIM_NO				// when data is relational
+	role SUBSCRIBER hasClaims CLAIM*			// a subscriber can have many claims (0..N)
+	role CLAIM isOwnedBy SUBSCRIBER				// a claim is owned by one subsciber
+	join CLAIM.SUB_NO = CLAIM.CLAIM_NO			// when data is relational
 
 define association
 	role 1 PERSON hasChildren 0..N PERSON			// a person can have many children
