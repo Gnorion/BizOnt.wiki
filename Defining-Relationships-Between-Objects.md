@@ -12,10 +12,10 @@ How should we represent the relationships between claims and audittrails?
 ## Some Examples
 
 ```js
-define model SUBSCRIBER
+define model CLAIM
     SUB_NO
-    claims (CLAIM)*           
-// subscribers have claims 
+    audittrails (AUDITTRAIL)*           
+// claims have audittrails 
 // This is just a list/collection/set/array of claims
 // Either physically embedded as in a json structure
 // Or logically embedded by means of primary and foreign keys
