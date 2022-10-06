@@ -21,6 +21,7 @@ define model SUBSCRIBER
 ```
 
 ## Defining Associations (Relationships) More Formally
+Claims have audittrails
 ```js
 define model CLAIM                              // Define an object called CLAIM
     ID, CLAIM_NO, AMOUNT, DATE                  // The properties of a Claim
@@ -43,6 +44,11 @@ define association CLAIM (theclaim) <1..N> AUDITRAIL (thetrails) join "AUDITTRAI
 ```
 theclaim is the role name that lets AUDITRAIL navigate to its parent CLAIM
 theTrails is the role name that lets CLAIM navigate to its collection of AUDITRAILs
+
+QUESTION: Should we define the association as a separate object or should it be part of the object it applies to.
+* If separate then we put all the info in one place
+* If as part of the object then we have the information in two places (if bidirectional)
+* For bidirectional, defining in one object should automatically add it to the other object
 ```js
 define association CLAIM <1..N> AUDITRAIL (thetrails) join "AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO" // claim to auditrails only
 
