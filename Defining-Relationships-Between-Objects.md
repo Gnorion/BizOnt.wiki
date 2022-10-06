@@ -1,4 +1,4 @@
-#Defining Relationships Between Objects
+#Defining Relationships Between Objects. ONTOLOGY IDEAS
 ```js
 define model SUBSCRIBER
     SUB_NO
@@ -7,24 +7,28 @@ define model SUBSCRIBER
 ```
 Its NOT an association. Associations are more rigorous relationships
 ```js
-define model CLAIM       ID, CLAIM_NO, AMOUNT, DATE             // The properties of a Claim
-define model AUDITTRAIL  ID, SUB_NO, CLAIM_NO, DETAILS, DATE    // The properties of an AuditTrail
-define association						// A defined association between Clain and AUDITTRAIL
-	source to target role audittrails    			// An audit trail has a parent claim				
-	target to source role claim				// claims have a collection of audit trails
-	source 	 CLAIM						// parent class
-	target	 AUDITRAIL					// child class
-	cardinality 1..N					// 1..N, N..1, N..N
-	navigability bidirectional				// source->target, target->source, bidirectional
-	join AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO  		// Only required if the associated collection is not embedded as in json
-                                                                // It might be in a database for example
+define model CLAIM                              // Define an object called CLAIM
+    ID, CLAIM_NO, AMOUNT, DATE                  // The properties of a Claim
+define model AUDITTRAIL                         // Define an objects called AUDITTRAIL
+    ID, SUB_NO, CLAIM_NO, DETAILS, DATE         // The properties of an AuditTrail
+define association				// A defined association between Clain and AUDITTRAIL
+	source to target role audittrails    	// An audit trail has a parent claim				
+	target to source role claim		// claims have a collection of audit trails
+	source 	 CLAIM				// parent class
+	target	 AUDITRAIL			// child class
+	cardinality 1..N			// 1..N, N..1, N..N, N..1
+	navigability bidirectional		// source->target, target->source, bidirectional
+	join AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO // Only required if the associated collection is not embedded as in json
+                                                // It might be in a database for example
 ```
 	
-// we could do it in a single line						
+We could do it in a single line						
+```js
 define association CLAIM (theclaim) <1..N> AUDITRAIL (thetrails) join "AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO"
-// theclaim is the role name that lets AUDITRAIL navigate to its parent CLAIM
-// theTrails is the role name that lets CLAIM navigate to its collection of AUDITRAILs
-
+```
+theclaim is the role name that lets AUDITRAIL navigate to its parent CLAIM
+theTrails is the role name that lets CLAIM navigate to its collection of AUDITRAILs
+```js
 define association CLAIM <1..N> AUDITRAIL (thetrails) join "AUDITTRAIL.CLAIM_NO=CLAIM.CLAIM_NO" // claim to auditrails only
 
 define association 
@@ -32,7 +36,7 @@ define association
 	role CLAIM isOwnedBy SUBSCRIBER					// a claim is owned by one subsciber
 	join CLAIM.SUB_NO = CLAIM.CLAIM_NO				// when data is relational
 
-	define association
+define association
 	role 1 PERSON hasChildren 0..N PERSON			// a person can have many children
 	role 1 PERSON hasParent   1..2 PERSON   		// a person can have many parents (at most 2)
 	
@@ -44,15 +48,15 @@ define association
 	role RULE          	actions    	ACTION*		join	RULE.ID = ACTION.RULEID
 	role CONDITION		parts		PART*		join	CONDITION.ID = PART.CONDITIONID
 // inverse roles if needed
-	role PROJECT 		isPartOf    WORKSPACE	
-	role DECISION       isPartOf    PROJECT 		// a rule must be part of one ruleset
-	role RULESET        isPartOf    DECISION
+	role PROJECT 		isPartOf       WORKSPACE	
+	role DECISION           isPartOf       PROJECT 		// a rule must be part of one ruleset
+	role RULESET            isPartOf       DECISION
 
 	
-	role RULE          	conditions 	CONDITION*	join	RULE.ID = CONDITION.RULEID			
-	role RULE          	actions    	ACTION*		join	RULE.ID = ACTION.RULEID
-	role PROJECT 		isPartOf    atMostOne WORKSPACE	
-	role DECISION       isPartOf    atMostOne PROJECT 
+	role RULE          	conditions     CONDITION*	join	RULE.ID = CONDITION.RULEID			
+	role RULE          	actions        ACTION*		join	RULE.ID = ACTION.RULEID
+	role PROJECT 		isPartOf       atMostOne WORKSPACE	
+	role DECISION           isPartOf       atMostOne PROJECT 
 	
 	
 define association  //students and teachers have a N..N association
@@ -68,3 +72,5 @@ define association
 	role PERSON isBrotherOf PERSON not transitive
 	
 	every SUBSCRIBER hasa CLAIM
+
+```
