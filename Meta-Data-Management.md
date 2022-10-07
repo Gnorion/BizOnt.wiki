@@ -6,6 +6,8 @@
 * Metadata management is the stepping stone to data discovery, search, collaboration, data quality and data governance.
 
 ## Example
+https://dmcommunity.org/challenge/challenge-sep-2017/
+
 ![image](https://user-images.githubusercontent.com/75703354/194465552-227878c2-a7b7-4e61-80b4-5d775733d586.png)
 
 ![image](https://user-images.githubusercontent.com/75703354/194465947-b2c31041-8df3-40a6-adf9-c91bc2ec9f25.png)
