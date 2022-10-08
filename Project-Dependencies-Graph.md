@@ -11,3 +11,5 @@ By drilling down into the details of each project we can see specifically which 
 ## Dependencies at the Decision Table Level
 ![image](https://user-images.githubusercontent.com/75703354/194730436-49fd6f28-340e-48f6-9f60-a4c30f6131d6.png)
 
+Drill down one more level and you can see which decision tables are causing the dependency
+
