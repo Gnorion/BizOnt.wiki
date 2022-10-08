@@ -1,6 +1,6 @@
 # Project Dependencies Graph
 ## Dependencies at the project level
-![image](https://user-images.githubusercontent.com/75703354/194730253-fa42051b-6fae-4680-ab77-7b5d163db1ec.png)
+![image](https://user-images.githubusercontent.com/75703354/194731193-a1d6b362-bcab-402d-8dfa-68f1d81f8d8c.png)
 
 The diagram shows that project 1 depends on project 2 which in turn depends on DT Function which in turn is an implementation of an abstract DT 
 ## Dependencies at the Decision Level
