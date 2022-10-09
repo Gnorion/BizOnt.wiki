@@ -14,8 +14,7 @@ How should we represent the relationships between claims and audittrails?
 ```js
 define model CLAIM
     SUB_NO
-    audittrails (AUDITTRAIL)*           
-// claims have audittrails 
+    audittrails (AUDITTRAIL)*        // every claim a number of audittrails 
 // This is just a list/collection/set/array of claims
 // Either physically embedded as in a json structure
 // Or logically embedded by means of primary and foreign keys
