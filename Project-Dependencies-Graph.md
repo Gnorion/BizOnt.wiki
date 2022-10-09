@@ -13,3 +13,4 @@ By drilling down into the details of each project we can see specifically which 
 
 Drill down one more level and you can see which decision tables are causing the dependency
 
+see also [[Alternative-Representations-of-Dependencies]]
