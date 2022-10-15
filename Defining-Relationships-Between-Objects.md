@@ -6,7 +6,7 @@ Suppose you have two collections of objects CLAIMS and AUDITTRAILS.
 
 Every claim will have one or more audit trail records (the first being created when the claim is initially submitted)
 
-As the claim is processed an audit trail records is added to show what has happened.
+As the claim is processed an audit trail record is added to show what has happened.
 
 How should we represent the relationships between claims and audittrails?
 ## Some Examples
