@@ -18,4 +18,10 @@ Here's how that would look in a BizVR Decision Table:
 
 If we add this rule `if X isa Y and Y can Z then X can Z`
 
-Then we will be able to deduce that Mary can give birth
+Then we will be able to deduce that Mary can give birth.
+
+In general subjects and objects may be literals, specific instances of classes or entire classes (and potentially categories)
+
+Some predicates are reflexive eg `Tom hasSibling Jim`implies `Jim hasSibling Tom` 
+
+and some are not eg `Tom hasSister Mary` does not imply that `Mary hasSister Tom`
