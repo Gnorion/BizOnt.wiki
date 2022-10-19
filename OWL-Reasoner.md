@@ -25,3 +25,12 @@ In general subjects and objects may be literals, specific instances of classes o
 Some predicates are reflexive eg `Tom hasSibling Jim`implies `Jim hasSibling Tom` 
 
 and some are not eg `Tom hasSister Mary` does not imply that `Mary hasSister Tom`
+
+# More Examples
+
+`For all x and y where x is a parent of y and y is a parent of z we can deduce that x is a grandparent of z`
+```
+binding:    {x,y in RDF where predicate='parentOf', x.object=y.subject}
+action:        RDF.new(x.subject,'grandparentOf',y.object)
+```
+
