@@ -1,3 +1,4 @@
+[Prolog Examples](https://github.com/AionNext/BizCod/wiki/Prolog-Examples)
 # OWL Reasoner
 Suppose we have these RDF triples
 ```
