@@ -5,8 +5,8 @@
 
 Business Ontology Definition Environment
 
-An ontology is a set of concepts and categories in a subject area or domain that shows their properties and the relations between them.
-They are used for representing shareable and reusable knowledge across a domain. Their ability to describe relationships and their high interconnectedness make them the bases for modeling high-quality, linked and coherent data.
+An ontology is a set of concepts and categories in a subject area or domain that shows the entities, their properties and the relations between them.
+They are used for representing shareable and reusable knowledge across a domain. Their ability to describe relationships and their high interconnectedness make them the basis for modeling high-quality, linked and coherent data.
 
 It is a way of organizing concepts, information, and ideas that is meant to be universal within a particular business domain, and allows for a common language to be spoken.
 
