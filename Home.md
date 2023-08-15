@@ -1,5 +1,8 @@
 # Welcome to the BizOnt wiki!
 * [BizDev Home](https://github.com/AionNext/BizDev/wiki)
+[.....BizVR........](https://github.com/AionNext/BizVR/wiki)
+[.........BizCod.........](https://github.com/AionNext/BizCod/wiki)
+[......BizOnt......](https://github.com/AionNext/BizOnt/wiki) 
 
 # What is an Ontology?
 
