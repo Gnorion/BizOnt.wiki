@@ -37,7 +37,7 @@ In practical terms, developing an ontology includes:
 * defining the relationships between classes 
 
 More Detail
-* [[Defining Ontologies Using Decision Tables]](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
+* [Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
 * [[Defining Data Models]]
 * [[Data Elements]]
 * [[Facts]]
