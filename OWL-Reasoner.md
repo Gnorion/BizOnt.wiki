@@ -1,4 +1,4 @@
-* [Prolog Examples](https://github.com/AionNext/BizCod/wiki/Prolog-Examples)
+* [Prolog Examples](https://github.com/AionNext/BizVR/wiki/Prolog-Examples)
 * [More on RDF Triples - an example](https://github.com/Gnorion/BizVR/wiki/Defining--RDF-Triple-Processing-Using-Decision-Tables)
 # OWL Reasoner
 Suppose we have these RDF triples
